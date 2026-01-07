@@ -1,0 +1,31 @@
+body{
+    background-image: url(images/mono-logo.png);
+    background-repeat: no-repeat;
+    background-position: top right;
+    font-family: Roboto, sans-serif;
+}
+h1{
+    color: gray;
+}
+h2{
+    color: rgb(207, 207, 207);
+}
+h3{
+    color: indigo;
+}
+h4{
+    color: indigo;
+}
+p{
+    color: indigo;
+}
+.cita{
+    text-align: center;
+    font-style: oblique;
+}
+#texto{
+    text-align: justify;
+}
+strong{
+    font-size: 40px;
+}

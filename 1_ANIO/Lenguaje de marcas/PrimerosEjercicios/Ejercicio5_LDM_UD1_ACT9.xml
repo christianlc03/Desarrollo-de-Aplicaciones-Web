@@ -1,0 +1,17 @@
+<servidores>
+    <servidor ip = "151.236.38.141">
+        <server_alias>ProfeServer</server_alias>
+        <OS>Ubuntu 16 español</OS> <!-- Comparten sistema operativo -->
+        <asignacion>Kike</asignacion>
+    </servidor>
+    <servidor ip = "85.234.128.180">
+        <server_alias>LuisServer</server_alias>
+        <OS>Ubuntu 16 español</OS> <!-- Comparten sistema operativo -->
+        <asignacion>Luis</asignacion>
+    </servidor>
+    <servidor ip = "85.234.128.168">
+        <server_alias>IsmaelServer</server_alias>
+        <OS>Ubuntu 16 español</OS> <!-- Comparten sistema operativo -->
+        <asignacion>Ismael</asignacion>
+    </servidor>
+</servidores>

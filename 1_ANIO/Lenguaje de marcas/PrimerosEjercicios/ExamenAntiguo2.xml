@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<clinica>
+    <clientes>
+        <cliente DNI = "49465849F">
+            <nombre>Pepe</nombre>
+            <apellidos>Hernandez Osuna</apellidos>
+            <telefono>645789654</telefono>
+            <email>iufusg@gmail.com</email>
+            <mascota nacimiento = "12-04-1999">
+                <nombre>Titi</nombre>
+                <raza>Doverman</raza>
+            </mascota>
+        </cliente>
+        <cliente DNI = "98845645S">
+            <nombre>Luis</nombre>
+            <apellidos>Martin Borrego</apellidos>
+            <telefono>78945612</telefono>
+            <email>asas@gmail.com</email>
+            <mascota nacimiento = "03-05-1998">
+                <nombre>Princesa</nombre>
+                <raza>Pitbull</raza>
+            </mascota>
+            <mascota nacimiento = "02-07-2000">
+                <nombre>Titan</nombre>
+                <raza>Chihuaha</raza>
+            </mascota>
+        </cliente>
+    </clientes>
+</clinica>

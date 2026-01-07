@@ -1,0 +1,8 @@
+OPCIONES DE FORMATO
+   strong (lo pone en negrita)
+   em (lo pone en cursiva)
+   del (tacha el texto)
+PARRAFOS Y SALTOS DE LINEA
+   p, h1, br, &nbsp
+IMAGENES
+  img (src, width, height)

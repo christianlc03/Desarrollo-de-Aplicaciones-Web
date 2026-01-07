@@ -1,0 +1,12 @@
+div{
+    padding: 50px;
+    margin: 20px;
+    width: 300px;
+    border: 15px solid darkgreen;
+    text-align: center;
+}
+
+.caja-linea{
+    display: inline-block;
+    border: 15px solid indigo;
+}

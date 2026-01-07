@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<concesionario>
+    <vehiculo matricula = "1234-TFV">
+        <marca>Seat</marca>
+        <modelo>Ibiza</modelo>
+    </vehiculo>
+    <vehiculo matricula = "4321-RDS">
+        <marca>Volvo</marca>
+        <modelo>S40</modelo>
+    </vehiculo>
+</concesionario>

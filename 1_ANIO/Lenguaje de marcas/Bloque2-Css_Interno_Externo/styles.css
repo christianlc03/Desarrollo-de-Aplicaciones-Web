@@ -1,0 +1,19 @@
+/* ----------------------------- */
+/* Centramos todas las cabeceras */
+/* ------------------------------*/
+
+h1, h2 {
+    text-align: center;
+}
+h1{
+    color: green;
+}
+h2{
+    color: red;
+}
+p{
+    color: green;
+}
+p.lorem{
+    color: blue;
+}

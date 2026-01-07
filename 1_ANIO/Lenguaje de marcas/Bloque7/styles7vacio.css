@@ -1,0 +1,11 @@
+p{
+    border-style: groove;
+    border-width: 10px;
+    border-color: purple;
+}
+
+a{
+    border-style: dashed;
+    border-radius: 10px;
+
+}

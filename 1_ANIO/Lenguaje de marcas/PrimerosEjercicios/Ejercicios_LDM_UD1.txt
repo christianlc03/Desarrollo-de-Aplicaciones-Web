@@ -1,0 +1,43 @@
+1.
+
+<?xml version="1.0"?>
+
+<noticia>
+	<titular>Renfe suspende la actividad en Atoca</titular>
+	<subtitular>Los pasajeros comienzan a manifestar su descontento a la compañia ferroviaria</subtitular>
+	<subtitular>Renfe promete que atenderá todas las quejas y solucionara todas las indicencias</subtitular>
+	<contenido>
+		<párrafo>Las estaciones de Sevilla, Valencia y Barcelona se ven desbordadas</párrafo>
+		<párrafo>Los usuarios desconocen el motivo de la suspensión</párrafo>
+		<párrafo>Renfe sigue sin dar explicaciones a lo sucedido</párrafo>
+	</contenido>
+</noticia>
+
+
+
+
+2. 
+
+<?xml version="1.0"?>
+
+<mensaje>
+	<remite>
+		<nombre>Alfredo Reino</nombre>
+		<email>alf@ibium.com</email>
+	</remite>
+	<destinatario>
+		<nombre>Bill Clinton</nombre>
+		<email>president@whitehouse.gov</email>
+	</destinatario>
+	<asunto>Hola Bill</asunto>
+	<texto>
+		<parrafo>¿Hola qué tal?</parrafo>
+		<parrafo>Quería hablar contigo porque...</parrafo>
+	</texto>
+</mensaje>
+
+
+3. 
+
+<?xml version="1.0"?>
+

@@ -1,0 +1,18 @@
+a:active{
+    background-color: red;
+    color: green;
+}
+a:hover{
+    background-color: black;
+    color: green;
+}
+div:hover{
+    transition-property: all;
+    transition-duration: 2s;
+    transition-timing-function: ease-in;
+    transition-delay: 1s;
+    color: red;
+}
+div{
+   
+}

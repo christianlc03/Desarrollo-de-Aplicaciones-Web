@@ -1,0 +1,16 @@
+CSS: formato (visual) separado de información-organización-semántica.
+
+Reglas.
+
+# para las id
+. para las clases
+
+selector { propiedad:valor; }
+
+Opciones de CSS:
+- style (dentro de etiquetas).
+- head (style).
+- hoja externa.
+
+Selector:
+- único. html

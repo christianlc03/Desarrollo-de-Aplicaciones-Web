@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba Formularios</title>
+</head>
+<body>
+    <form action="inventado.php" method="get">
+        Lenguaje/s que conoce:
+        <select>
+        <optgroup label="Codigos">
+            <option>Java</option>
+            <option selected="selected">SQL</option>
+            <option>HTML</option>
+            <option>Basic</option>
+            <option>C</option>
+        </optgroup>
+        <optgroup label="Deportes">
+            <option>Futbol</option>
+            <option>Beisbol</option>
+            <option>Tenis</option>
+            <option>Rugby</option>
+            <option>Ajedrez</option>
+        </optgroup>
+        </select>
+        <br/><br/><label for="nombre">Nombre</label>
+        <br/><input type="text" id="nombre">
+        <br/><br/><input type="checkbox" id="socio"/>
+        <label for="socio">Socio</label>
+    </form>  
+</body>
+</html>

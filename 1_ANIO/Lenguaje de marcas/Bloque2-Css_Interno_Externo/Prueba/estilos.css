@@ -1,0 +1,16 @@
+strong{
+    text-decoration-line: line-through;
+    text-decoration-style: wavy;
+    text-decoration-thickness: 0.01px;
+    font-size: 25px;
+    font-family: "Tangerine";
+}
+p{
+    text-align: center;
+}
+
+span{
+    font-style: oblique;
+    font-weight: bolder;
+    font-variant: small-caps;
+}

@@ -1,0 +1,22 @@
+html{
+    background-color: black;
+}
+p{
+    color: white;
+}
+#principal{
+    background-color: white;
+}
+h2{
+    background-color: rgb(211, 211, 211);
+}
+li{
+    color: white;
+}
+radio{
+    color: blue;
+    text-decoration: underline;
+}
+p#enlaces{
+    text-decoration: underline;
+}

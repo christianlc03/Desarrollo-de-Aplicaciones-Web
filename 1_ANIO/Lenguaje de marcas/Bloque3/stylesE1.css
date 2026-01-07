@@ -1,0 +1,26 @@
+body{
+    background-image: url("tv.png");
+    background-repeat: no-repeat;
+    background-position: top  right;
+    background-attachment:fixed;
+}
+p{
+    color: black;
+    text-align: justify;
+}
+#principal{
+    background-color: white;
+}
+h2{
+    background-color: rgb(211, 211, 211);
+}
+li{
+    color: white;
+}
+radio{
+    color: blue;
+    text-decoration: underline;
+}
+p#enlaces{
+    text-decoration: underline;
+}

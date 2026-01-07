@@ -1,0 +1,26 @@
+<calificaciones>
+    <alumno ID = "1"> <!-- Suspende -->
+        <nombre>Iván</nombre>
+        <apellidos>Álvarez Polo</apellidos>
+        <PrimerTrimeste>2.21</PrimerTrimeste>
+        <SegundoTrimestre>0.00</SegundoTrimestre>
+        <TercerTrimestre>3.20</TercerTrimestre>
+        <Final>1.80</Final>
+    </alumno>
+    <alumno ID = "2"> <!-- Aprobado -->
+        <nombre>Sergio</nombre>
+        <apellidos>Bejarano Arroyo</apellidos>
+        <PrimerTrimeste>8.69</PrimerTrimeste>
+        <SegundoTrimestre>5.68</SegundoTrimestre>
+        <TercerTrimestre>5.70</TercerTrimestre>
+        <Final>6.69</Final>
+    </alumno>    
+    <alumno ID = "3"> <!-- Mejor calificacion -->
+        <nombre>Ismael</nombre>
+        <apellidos>Calero Tomé</apellidos>
+        <PrimerTrimeste>8.05</PrimerTrimeste>
+        <SegundoTrimestre>7.75</SegundoTrimestre>
+        <TercerTrimestre>6.50</TercerTrimestre>
+        <Final>7.44</Final>  
+    </alumno>          
+</calificaciones>

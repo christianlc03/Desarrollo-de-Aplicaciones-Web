@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rellena tu CV</title>
+</head>
+<body>
+    <h2>Rellena tu CV</h2>
+    <form action="https://jkorpela.fi/cgi-bin/echo.cgi" method="get"></form>
+    <fieldset>
+        <legend>Datos personales</legend>
+        <br/>Provincia
+        <select>
+            <option selected>- selecciona -</option>
+            <option>Sevilla</option>
+            <option>Malaga</option>
+            <option>Huelva</option>
+            <option>Cadiz</option>
+            <option>Cordoba</option>
+            <option>Granada</option>
+            <option>Jaen</option>
+            <option>Almeria</option>
+        </select>
+        <br/><br/>Fecha de nacimiento
+        <br/><input type="text" size="2" maxlength="2"/>
+        de
+        <select>
+            <option selected>Enero</option>
+            <option>Febrero</option>
+            <option>Marzo</option>
+            <option>Abril</option>
+            <option>Mayo</option>
+            <option>Junio</option>
+            <option>Julio</option>
+            <option>Agosto</option>
+            <option>Septiembre</option>
+            <option>Octubre</option>
+            <option>Noviembre</option>
+            <option>Diciembre</option>
+        </select>
+        de
+        <input type="text" size="4" maxlength="4"/>
+        <br/><br/>Tema de interés
+        <br/><select size="5" multiple>
+            <option>Administración de base de datos</option>
+            <option>Análisis y programación</option>
+            <option>Arquitectura</option>
+            <option>Calidad</option>
+            <option>Marketing y Finanzas</option>
+            <option>Desarrollador Web</option>
+        </select>
+    </fieldset>
+</body>
+</html>
