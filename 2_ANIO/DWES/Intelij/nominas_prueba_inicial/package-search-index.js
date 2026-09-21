@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"laboral"},{"l":"laboral.exception"},{"l":"launcher"}];updateSearchResults();
